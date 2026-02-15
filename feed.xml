@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Trigger Feed</title>
+    <link>https://fsfsasdfs.github.io/feed/</link>
+    <description>Automation trigger feed</description>
+
+    <item>
+      <title>Initial Item</title>
+      <description>Setup</description>
+      <pubDate>Sun, 15 Feb 2026 10:00:00 GMT</pubDate>
+      <guid>init-1</guid>
+    </item>
+
+  </channel>
+</rss>
